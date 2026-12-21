@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=E0218A&center=true&vCenter=true&repeat=false&width=300&height=45&lines=Kenza+Amoura" alt="Kenza Amoura" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=E0218A&center=true&vCenter=true&repeat=false&width=500&height=65&lines=Kenza+Amoura" alt="Kenza Amoura" />
 
 <br/>
 
